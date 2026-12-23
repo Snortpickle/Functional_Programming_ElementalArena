@@ -1,0 +1,11 @@
+Minimax depth 3 | paired initiative | varying initial mana
+ELEMENTAL ARENA   /   SIMULATION REPORT
+------------------------------------------------------
+Battles: 1000    Draws: 4    First mover wins: 570
+Mean turns per battle: 21.41
+
+Element       Played    Wins  Losses   Draws     Win %
+Fire             502     237     262       3      47.2
+Water            500     280     218       2      56.0
+Earth            500     216     283       1      43.2
+Lightning        498     263     233       2      52.8
